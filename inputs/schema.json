@@ -1,0 +1,25 @@
+{
+  "trials.csv": {
+    "sample_id": "Unique trial identifier ending with _eventNNNNN; the suffix identifies the zero-based recording event",
+    "subject": "Participant identifier; all configured participants are required",
+    "template_id": "Base rhythm family shared by all transpositions; five unique families",
+    "stimulus_id": "Exact stimulus identifier in stimuli.csv and idyom_notes.csv",
+    "label": "0 for Low/UN, 1 for High/P",
+    "eeg_path": "Continuous SET/FDT or NPZ path, relative to trials.csv or absolute"
+  },
+  "stimuli.csv": {
+    "stimulus_id": "Unique stimulus identifier",
+    "audio_path": "WAV path relative to stimuli.csv or absolute"
+  },
+  "independent_training_ioi.json": "Optional independent-corpus list of integer IOI sequences for target_provider=idyom; do not include experimental stimuli",
+  "stimulus_intervals.csv": {
+    "stimulus_id": "Stimulus identifier",
+    "onset_s": "Observed note onset in seconds",
+    "ioi_ticks": "Observed inter-onset interval ending at this onset, in the independent corpus tick units"
+  },
+  "idyom_notes.csv": {
+    "stimulus_id": "Stimulus identifier",
+    "onset_s": "Event time from stimulus start; an exact critical-beat row at 3.6 seconds is required",
+    "entropy": "Pre-event predictive entropy of the critical beat, computed from preceding context only"
+  }
+}

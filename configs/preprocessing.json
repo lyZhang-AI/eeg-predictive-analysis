@@ -1,0 +1,14 @@
+{
+  "raw_dir": "inputs/raw_cnt",
+  "filtered_dir": "outputs/preprocessing/filtered",
+  "cleaned_dir": "outputs/preprocessing/cleaned",
+  "channel_locations": "inputs/channel_locations.ced",
+  "target_srate": 500,
+  "highpass_hz": 0.1,
+  "lowpass_hz": 35,
+  "expected_channels": 62,
+  "remove_channels": ["HEO", "VEO", "TRIGGER"],
+  "minimum_alias_attenuation_db": 50,
+  "ica_threshold": 0.9,
+  "seed": 2026
+}
